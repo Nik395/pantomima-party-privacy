@@ -1,0 +1,42 @@
+{
+  "title": "Politika privatnosti",
+  "app": "Pantomima Party",
+  "developer": "TwoCat Games",
+  "email": "nik395.2002@gmail.com",
+  "updated": "4. septembar 2026.",
+  "summary": "Igra radi bez naloga i bez interneta. Imena, pojmovi i rezultati partije obrađuju se na vašem telefonu i ne šalju se izdavaču.",
+  "sections": [
+    {
+      "title": "O ovoj politici",
+      "paragraphs": ["Pantomima Party je društvena igra izdavača TwoCat Games. Ova politika objašnjava obradu podataka u Android aplikaciji rs.pantomimaparty.pantomima_party, na ovoj stranici i prilikom obraćanja podršci."]
+    },
+    {
+      "title": "Podaci tokom igre",
+      "paragraphs": ["Aplikacija radi bez korisničkog naloga i bez internet veze. Imena igrača i timova, uneti pojmovi, izabrani paketi reči i rezultati obrađuju se u radnoj memoriji uređaja radi prikazivanja i vođenja partije. Možete koristiti nadimke umesto pravih imena. Aplikacija ne šalje te podatke izdavaču niti drugim primaocima.", "Pantomima Party nema oglase, ugrađenu analitiku, servis za prijavu grešaka niti kupovine u aplikaciji. Ne pristupa kontaktima, lokaciji, kameri ili mikrofonu i ne koristi reklamni identifikator. Muzika, zvučni efekti i ugrađeni paketi reči nalaze se u samoj aplikaciji."]
+    },
+    {
+      "title": "Šta vide drugi igrači",
+      "paragraphs": ["Igra se igra na zajedničkom telefonu. Imena timova, imena igrača i rezultati vide se na ekranu. Uneti pojmovi prikazuju se igraču koji ih unosi i kasnije se koriste na karticama u partiji. Privatni unos ne znači da će reči ostati skrivene tokom cele igre. Ne unosite osetljive informacije ili pojmove koje ne želite da drugi učesnici vide tokom partije."]
+    },
+    {
+      "title": "Čuvanje i brisanje podataka partije",
+      "paragraphs": ["Aplikacija nema server sa podacima igrača i ne čuva partiju u bazi podataka ili trajnoj lokalnoj datoteci. Podaci tekuće partije ostaju u memoriji dok ih aplikacija koristi, a nestaju kada se njen proces završi. Sam prelazak u drugu aplikaciju ne mora da završi proces. Nova igra započinje sa novom partijom. Nema korisničkog naloga koji je potrebno obrisati."]
+    },
+    {
+      "title": "Bezbednost",
+      "paragraphs": ["Podaci partije se obrađuju na telefonu. Osobe koje imaju pristup otključanom uređaju mogu videti sadržaj prikazan u aplikaciji. Zaštita pristupa samom uređaju zavisi od podešavanja i zaštite telefona. Aplikacija ne prenosi podatke partije preko mreže."]
+    },
+    {
+      "title": "Ako se obratite podršci",
+      "paragraphs": ["Kontakt za podršku i pitanja o privatnosti je nik395.2002@gmail.com. Ako nam pošaljete email, vašu adresu i sadržaj poruke koristimo da odgovorimo na upit i rešimo prijavljeni problem. Poruke se obrađuju putem Gmail usluge i ne povezuju se sa partijama u aplikaciji.", "Prepisku čuvamo onoliko koliko je potrebno za rešavanje upita i povezano praćenje problema, odnosno koliko je potrebno za ispunjavanje primenjivih zakonskih obaveza. Za zahtev za brisanje prepiske ili pitanja o njenom čuvanju pišite na isti email. U poruku uključite samo podatke potrebne za rešavanje upita."]
+    },
+    {
+      "title": "Google Play i poseta web stranici",
+      "paragraphs": ["Google Play, Gmail i operativni sistem mogu zasebno obrađivati podatke u vezi sa instalacijom, komunikacijom, bezbednošću i radom svojih usluga prema njihovim pravilima i vašim podešavanjima. To nisu podaci koje Pantomima Party šalje sopstvenom serveru. Google politika privatnosti dostupna je na https://policies.google.com/privacy.", "Javna stranica ove politike koristi GitHub Pages. Kada otvorite web stranicu, GitHub obrađuje tehničke podatke, uključujući IP adresu, radi isporuke i zaštite sajta. Na stranicu nismo dodali oglase, analitiku, obrasce ili kolačiće za praćenje. GitHub politika privatnosti dostupna je na https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement. Čitanje politike unutar aplikacije radi lokalno i ne otvara ovu web stranicu."]
+    },
+    {
+      "title": "Izmene i kontakt",
+      "paragraphs": ["Promene u obradi podataka biće opisane u ažuriranoj politici sa novim datumom. Politika i odgovarajuće informacije u Google Play prodavnici prate funkcije objavljene verzije aplikacije.", "Izdavač: TwoCat Games. Kontakt za pitanja o privatnosti: nik395.2002@gmail.com."]
+    }
+  ]
+}
