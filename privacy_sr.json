@@ -3,40 +3,78 @@
   "app": "Pantomima Party",
   "developer": "TwoCat Games",
   "email": "nik395.2002@gmail.com",
-  "updated": "4. septembar 2026.",
-  "summary": "Igra radi bez naloga i bez interneta. Imena, pojmovi i rezultati partije obrađuju se na vašem telefonu i ne šalju se izdavaču.",
+  "updated": "8. septembar 2026.",
+  "summary": "Igra radi bez naloga i bez pristupa internetu. Možete igrati na jednom telefonu ili za pripremu partije povezati aplikacije preko zajedničke Wi-Fi mreže ili hotspota. U lokalnoj sobi podaci se prenose između telefona učesnika; ne šalju se izdavaču niti cloud servisu.",
   "sections": [
     {
       "title": "O ovoj politici",
-      "paragraphs": ["Pantomima Party je društvena igra izdavača TwoCat Games. Ova politika objašnjava obradu podataka u Android aplikaciji rs.pantomimaparty.pantomima_party, na ovoj stranici i prilikom obraćanja podršci."]
+      "paragraphs": [
+        "Pantomima Party je društvena igra izdavača TwoCat Games. Ova politika objašnjava obradu podataka u Android aplikaciji rs.pantomimaparty.pantomima_party, na ovoj stranici i prilikom obraćanja podršci."
+      ]
     },
     {
       "title": "Podaci tokom igre",
-      "paragraphs": ["Aplikacija radi bez korisničkog naloga i bez internet veze. Imena igrača i timova, uneti pojmovi, izabrani paketi reči i rezultati obrađuju se u radnoj memoriji uređaja radi prikazivanja i vođenja partije. Možete koristiti nadimke umesto pravih imena. Aplikacija ne šalje te podatke izdavaču niti drugim primaocima.", "Pantomima Party nema oglase, ugrađenu analitiku, servis za prijavu grešaka niti kupovine u aplikaciji. Ne pristupa kontaktima, lokaciji, kameri ili mikrofonu i ne koristi reklamni identifikator. Muzika, zvučni efekti i ugrađeni paketi reči nalaze se u samoj aplikaciji."]
+      "paragraphs": [
+        "Aplikacija radi bez korisničkog naloga. Imena igrača i timova, uneti pojmovi, izabrani paketi reči i rezultati obrađuju se u radnoj memoriji uređaja radi pripreme i vođenja partije. Možete koristiti nadimke umesto pravih imena. Pri igri na jednom telefonu podaci ostaju na tom uređaju. Pri opcionom lokalnom unosu podaci potrebni za sobu prenose se direktno između aplikacija učesnika, kako je opisano u nastavku. Ne šalju se izdavaču.",
+        "Pantomima Party nema oglase, ugrađenu analitiku, servis za prijavu grešaka niti kupovine u aplikaciji. Ne pristupa kontaktima, kameri ili mikrofonu, ne čita GPS koordinate i ne koristi reklamni identifikator. Muzika, zvučni efekti i ugrađeni paketi reči nalaze se u samoj aplikaciji."
+      ]
+    },
+    {
+      "title": "Opcioni unos preko lokalne mreže",
+      "paragraphs": [
+        "Svaki učesnik koristi instaliranu aplikaciju na svom telefonu. Telefon domaćina privremeno vodi sobu na istoj Wi-Fi mreži ili hotspotu. Nije potreban udaljeni server, veb obrazac ili internet veza. Uređaji koriste lokalne mrežne adrese, PIN sobe i pristupne tokene radi povezivanja i razlikovanja učesnika. Naziv i lokalna adresa otvorene sobe mogu biti vidljivi uređajima na istoj mreži radi pronalaženja sobe; za ulazak je potreban PIN.",
+        "Domaćin deli spisak timova i igrača i status spremnosti. Učesnik bira svoje mesto i tokom unosa šalje izmene svog nacrta telefonu domaćina, a zatim potvrđuje svojih 10 pojmova. Prihvaćeni pojmovi čine zajednički špil na telefonu domaćina. Ostali učesnici ne dobijaju tuđi unos ili ceo špil kroz poruke o statusu. Po završetku pripreme tri runde se igraju na telefonu domaćina."
+      ]
+    },
+    {
+      "title": "Dozvole za lokalno povezivanje",
+      "paragraphs": [
+        "Android mrežne i Wi-Fi dozvole omogućavaju lokalnu vezu, pronalaženje sobe i upravljanje hotspotom koji aplikacija pokrene. Dozvola INTERNET potrebna je Androidu i za lokalne mrežne sokete; aplikacija je koristi za vezu između telefona, bez slanja podataka igre na internet.",
+        "Za pravljenje lokalnog hotspota Android 13 i noviji traže dozvolu za obližnje Wi-Fi uređaje. Android 8–12 za istu sistemsku funkciju može zahtevati dozvolu i uključenu uslugu lokacije. Aplikacija ne očitava fizičku lokaciju ili GPS koordinate niti ih izvodi iz Wi-Fi podataka. Ako ne omogućite ove dozvole, možete nastaviti igru na jednom telefonu ili koristiti podržano povezivanje na već podešenoj mreži.",
+        "Hotspot koji aplikacija napravi služi samo lokalnom povezivanju; ne deli mobilni internet. Ostali učesnici pridružuju mu se kroz Wi-Fi podešavanja svojih telefona. Operativni sistem upravlja sačuvanim Wi-Fi mrežama prema svojim podešavanjima."
+      ]
     },
     {
       "title": "Šta vide drugi igrači",
-      "paragraphs": ["Igra se igra na zajedničkom telefonu. Imena timova, imena igrača i rezultati vide se na ekranu. Uneti pojmovi prikazuju se igraču koji ih unosi i kasnije se koriste na karticama u partiji. Privatni unos ne znači da će reči ostati skrivene tokom cele igre. Ne unosite osetljive informacije ili pojmove koje ne želite da drugi učesnici vide tokom partije."]
+      "paragraphs": [
+        "Imena timova i igrača i status spremnosti vide učesnici lokalne sobe. Tokom unosa aplikacija prikazuje svakom igraču njegove pojmove; pregled sobe ne prikazuje tuđe reči. Telefon domaćina prima prihvaćene pojmove radi formiranja špila. Tokom tri runde imena, rezultati i kartice prikazuju se na zajedničkom telefonu. Privatni unos ne znači da će reči ostati skrivene tokom cele igre. Ne unosite osetljive informacije ili pojmove koje ne želite da drugi učesnici vide tokom partije."
+      ]
     },
     {
       "title": "Čuvanje i brisanje podataka partije",
-      "paragraphs": ["Aplikacija nema server sa podacima igrača i ne čuva partiju u bazi podataka ili trajnoj lokalnoj datoteci. Podaci tekuće partije ostaju u memoriji dok ih aplikacija koristi, a nestaju kada se njen proces završi. Sam prelazak u drugu aplikaciju ne mora da završi proces. Nova igra započinje sa novom partijom. Nema korisničkog naloga koji je potrebno obrisati."]
+      "paragraphs": [
+        "Izdavač nema server sa podacima igrača. Privremena lokalna soba radi na telefonu domaćina. Aplikacija ne upisuje sobu, nacrte pojmova ili tok partije u bazu podataka ili trajnu lokalnu datoteku. Podaci ostaju u radnoj memoriji dok ih aplikacija koristi, a nestaju kada se njen proces završi. Zatvaranje sobe prekida lokalni unos; pri početku igre prihvaćeni pojmovi ostaju u memoriji domaćina kao špil partije.",
+        "Kratak prekid mrežne veze ne mora obrisati već prihvaćene pojmove u aktivnoj sobi. Ponovno povezivanje moguće je dok su soba i podaci za pristup i dalje u memoriji odgovarajućih aplikacija. Gašenje procesa domaćina prekida sobu i ne omogućava automatsko vraćanje partije; gašenje procesa učesnika gubi njegov lokalni nacrt i podatke za povratak. Sam prelazak u drugu aplikaciju ne mora da završi proces. Nova igra započinje sa novom partijom. Nema korisničkog naloga koji je potrebno obrisati."
+      ]
     },
     {
       "title": "Bezbednost",
-      "paragraphs": ["Podaci partije se obrađuju na telefonu. Osobe koje imaju pristup otključanom uređaju mogu videti sadržaj prikazan u aplikaciji. Zaštita pristupa samom uređaju zavisi od podešavanja i zaštite telefona. Aplikacija ne prenosi podatke partije preko mreže."]
+      "paragraphs": [
+        "Lokalna soba koristi šifrovanu TLS vezu između telefona, PIN i posebne pristupne tokene za učesnike. Za svaku sobu telefon domaćina pravi privremeni sertifikat i ključ u memoriji. Pre slanja PIN-a i privatnih pojmova igrač upoređuje prikazani zaštitni kod sa kodom na telefonu domaćina i potvrđuje da se poklapaju. Aplikacija zatim proverava puni otisak tog sertifikata pri povezivanju i ponovnom povezivanju. Ako se kod ne poklapa, ne potvrđujte ulazak. Automatsko pronalaženje sobe samo po sebi nije potvrda njenog identiteta.",
+        "Osobe koje imaju pristup otključanom uređaju mogu videti sadržaj prikazan u aplikaciji. Telefon domaćina obrađuje ceo špil, iako se tuđi pojmovi ne prikazuju u pregledu sobe. Zaštita pristupa samom uređaju zavisi od podešavanja i zaštite telefona.",
+        "Koristite pouzdanu Wi-Fi mrežu ili hotspot sa lozinkom i delite pristup samo sa učesnicima. Naziv i lokalna adresa sobe potrebni za pronalaženje mogu biti vidljivi drugim uređajima na mreži; privatni unos i pristupni podaci prenose se kroz šifrovanu vezu. Šifrovanje ne skriva kartice od igrača tokom same partije."
+      ]
     },
     {
       "title": "Ako se obratite podršci",
-      "paragraphs": ["Kontakt za podršku i pitanja o privatnosti je nik395.2002@gmail.com. Ako nam pošaljete email, vašu adresu i sadržaj poruke koristimo da odgovorimo na upit i rešimo prijavljeni problem. Poruke se obrađuju putem Gmail usluge i ne povezuju se sa partijama u aplikaciji.", "Prepisku čuvamo onoliko koliko je potrebno za rešavanje upita i povezano praćenje problema, odnosno koliko je potrebno za ispunjavanje primenjivih zakonskih obaveza. Za zahtev za brisanje prepiske ili pitanja o njenom čuvanju pišite na isti email. U poruku uključite samo podatke potrebne za rešavanje upita."]
+      "paragraphs": [
+        "Kontakt za podršku i pitanja o privatnosti je nik395.2002@gmail.com. Ako nam pošaljete email, vašu adresu i sadržaj poruke koristimo da odgovorimo na upit i rešimo prijavljeni problem. Poruke se obrađuju putem Gmail usluge i ne povezuju se sa partijama u aplikaciji.",
+        "Prepisku čuvamo onoliko koliko je potrebno za rešavanje upita i povezano praćenje problema, odnosno koliko je potrebno za ispunjavanje primenjivih zakonskih obaveza. Za zahtev za brisanje prepiske ili pitanja o njenom čuvanju pišite na isti email. U poruku uključite samo podatke potrebne za rešavanje upita."
+      ]
     },
     {
       "title": "Google Play i poseta web stranici",
-      "paragraphs": ["Google Play, Gmail i operativni sistem mogu zasebno obrađivati podatke u vezi sa instalacijom, komunikacijom, bezbednošću i radom svojih usluga prema njihovim pravilima i vašim podešavanjima. To nisu podaci koje Pantomima Party šalje sopstvenom serveru. Google politika privatnosti dostupna je na https://policies.google.com/privacy.", "Javna stranica ove politike koristi GitHub Pages. Kada otvorite web stranicu, GitHub obrađuje tehničke podatke, uključujući IP adresu, radi isporuke i zaštite sajta. Na stranicu nismo dodali oglase, analitiku, obrasce ili kolačiće za praćenje. GitHub politika privatnosti dostupna je na https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement. Čitanje politike unutar aplikacije radi lokalno i ne otvara ovu web stranicu."]
+      "paragraphs": [
+        "Google Play, Gmail i operativni sistem mogu zasebno obrađivati podatke u vezi sa instalacijom, komunikacijom, bezbednošću i radom svojih usluga prema njihovim pravilima i vašim podešavanjima. To nisu podaci koje Pantomima Party šalje sopstvenom serveru. Google politika privatnosti dostupna je na https://policies.google.com/privacy.",
+        "Javna stranica ove politike koristi GitHub Pages. Kada otvorite web stranicu, GitHub obrađuje tehničke podatke, uključujući IP adresu, radi isporuke i zaštite sajta. Na stranicu nismo dodali oglase, analitiku, obrasce ili kolačiće za praćenje. GitHub politika privatnosti dostupna je na https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement. Čitanje politike unutar aplikacije radi lokalno i ne otvara ovu web stranicu."
+      ]
     },
     {
       "title": "Izmene i kontakt",
-      "paragraphs": ["Promene u obradi podataka biće opisane u ažuriranoj politici sa novim datumom. Politika i odgovarajuće informacije u Google Play prodavnici prate funkcije objavljene verzije aplikacije.", "Izdavač: TwoCat Games. Kontakt za pitanja o privatnosti: nik395.2002@gmail.com."]
+      "paragraphs": [
+        "Promene u obradi podataka biće opisane u ažuriranoj politici sa novim datumom. Politika i odgovarajuće informacije u Google Play prodavnici prate funkcije objavljene verzije aplikacije.",
+        "Izdavač: TwoCat Games. Kontakt za pitanja o privatnosti: nik395.2002@gmail.com."
+      ]
     }
   ]
 }
