@@ -1,22 +1,22 @@
 {
   "title": "Politika privatnosti",
-  "app": "Pantomima Party",
+  "app": "Šeširko",
   "developer": "TwoCat Games",
   "email": "nik395.2002@gmail.com",
-  "updated": "8. septembar 2026.",
+  "updated": "19. decembar 2026.",
   "summary": "Igra radi bez naloga i bez pristupa internetu. Možete igrati na jednom telefonu ili za pripremu partije povezati aplikacije preko zajedničke Wi-Fi mreže ili hotspota. U lokalnoj sobi podaci se prenose između telefona učesnika; ne šalju se izdavaču niti cloud servisu.",
   "sections": [
     {
       "title": "O ovoj politici",
       "paragraphs": [
-        "Pantomima Party je društvena igra izdavača TwoCat Games. Ova politika objašnjava obradu podataka u Android aplikaciji rs.pantomimaparty.pantomima_party, na ovoj stranici i prilikom obraćanja podršci."
+        "Šeširko je društvena igra izdavača TwoCat Games, ranije poznata kao Pantomima Party. Ova politika objašnjava obradu podataka u Android aplikaciji rs.pantomimaparty.pantomima_party, na ovoj stranici i prilikom obraćanja podršci."
       ]
     },
     {
       "title": "Podaci tokom igre",
       "paragraphs": [
         "Aplikacija radi bez korisničkog naloga. Imena igrača i timova, uneti pojmovi, izabrani paketi reči i rezultati obrađuju se u radnoj memoriji uređaja radi pripreme i vođenja partije. Možete koristiti nadimke umesto pravih imena. Pri igri na jednom telefonu podaci ostaju na tom uređaju. Pri opcionom lokalnom unosu podaci potrebni za sobu prenose se direktno između aplikacija učesnika, kako je opisano u nastavku. Ne šalju se izdavaču.",
-        "Pantomima Party nema oglase, ugrađenu analitiku, servis za prijavu grešaka niti kupovine u aplikaciji. Ne pristupa kontaktima, kameri ili mikrofonu, ne čita GPS koordinate i ne koristi reklamni identifikator. Muzika, zvučni efekti i ugrađeni paketi reči nalaze se u samoj aplikaciji."
+        "Šeširko nema oglase, ugrađenu analitiku, servis za prijavu grešaka niti kupovine u aplikaciji. Ne pristupa kontaktima, kameri ili mikrofonu, ne čita GPS koordinate i ne koristi reklamni identifikator. Muzika, zvučni efekti i ugrađeni paketi reči nalaze se u samoj aplikaciji."
       ]
     },
     {
@@ -65,7 +65,7 @@
     {
       "title": "Google Play i poseta web stranici",
       "paragraphs": [
-        "Google Play, Gmail i operativni sistem mogu zasebno obrađivati podatke u vezi sa instalacijom, komunikacijom, bezbednošću i radom svojih usluga prema njihovim pravilima i vašim podešavanjima. To nisu podaci koje Pantomima Party šalje sopstvenom serveru. Google politika privatnosti dostupna je na https://policies.google.com/privacy.",
+        "Google Play, Gmail i operativni sistem mogu zasebno obrađivati podatke u vezi sa instalacijom, komunikacijom, bezbednošću i radom svojih usluga prema njihovim pravilima i vašim podešavanjima. To nisu podaci koje Šeširko šalje sopstvenom serveru. Google politika privatnosti dostupna je na https://policies.google.com/privacy.",
         "Javna stranica ove politike koristi GitHub Pages. Kada otvorite web stranicu, GitHub obrađuje tehničke podatke, uključujući IP adresu, radi isporuke i zaštite sajta. Na stranicu nismo dodali oglase, analitiku, obrasce ili kolačiće za praćenje. GitHub politika privatnosti dostupna je na https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement. Čitanje politike unutar aplikacije radi lokalno i ne otvara ovu web stranicu."
       ]
     },

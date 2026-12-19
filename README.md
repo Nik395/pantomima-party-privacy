@@ -1,4 +1,4 @@
-# Pantomima Party — politika privatnosti
+# Šeširko — politika privatnosti
 
 Javna politika privatnosti i kontakt za igru izdavača TwoCat Games.
 
