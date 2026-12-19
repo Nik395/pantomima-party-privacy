@@ -20,6 +20,13 @@
       ]
     },
     {
+      "title": "Uvod, zvuk i ocenjivanje",
+      "paragraphs": [
+        "Uvodni video TwoCat Games je deo aplikacije i prikazuje se bez interneta. Podešavanja muzike i zvučnih efekata čuvaju se lokalno na telefonu.",
+        "Posle završene partije Google Play može ponuditi da ocenite igru. Ocenjivanje je dobrovoljno. Google Play upravlja prikazom i obradom ocena i javnih recenzija. Igra ne dobija informaciju o tome da li ste poslali ocenu niti koju ste ocenu izabrali. Lokalno se beleži vreme poslednjeg pokretanja tog postupka kako se poziv ne bi često ponavljao. Te postavke možete ukloniti brisanjem podataka aplikacije."
+      ]
+    },
+    {
       "title": "Pozivi i deljenje rezultata",
       "paragraphs": [
         "Od verzije 1.8 možete otvoriti pregled poziva ili rezultata. Kada izaberete deljenje, sistemu prosleđujete poruku ili sliku sa vezom do Google Play prodavnice i, za rezultat, brojevima poena po bojama. Imena, reči i pristup sobi nisu deo poruke, slike ili QR koda. Slika se privremeno čuva u kešu aplikacije koji možete obrisati u podešavanjima Androida. Kopiranje stavlja vezu u sistemski međuspremnik.",
