@@ -4,7 +4,7 @@
   "developer": "TwoCat Games",
   "email": "nik395.2002@gmail.com",
   "updated": "19. decembar 2026.",
-  "summary": "Igra radi bez naloga i bez pristupa internetu. Možete igrati na jednom telefonu ili za pripremu partije povezati aplikacije preko zajedničke Wi-Fi mreže ili hotspota. U lokalnoj sobi podaci se prenose između telefona učesnika; ne šalju se izdavaču niti cloud servisu.",
+  "summary": "Za igru nisu potrebni nalog ni pristup internetu. Možete igrati na jednom telefonu ili pripremiti partiju preko zajedničke Wi-Fi mreže ili hotspota. Imena i pojmovi ostaju na telefonima učesnika. Deljenje poziva i rezultata je opciono. U izdanjima koja nude statistiku ona je isključena dok ne date pristanak.",
   "sections": [
     {
       "title": "O ovoj politici",
@@ -16,7 +16,24 @@
       "title": "Podaci tokom igre",
       "paragraphs": [
         "Aplikacija radi bez korisničkog naloga. Imena igrača i timova, uneti pojmovi, izabrani paketi reči i rezultati obrađuju se u radnoj memoriji uređaja radi pripreme i vođenja partije. Možete koristiti nadimke umesto pravih imena. Pri igri na jednom telefonu podaci ostaju na tom uređaju. Pri opcionom lokalnom unosu podaci potrebni za sobu prenose se direktno između aplikacija učesnika, kako je opisano u nastavku. Ne šalju se izdavaču.",
-        "Šeširko nema oglase, ugrađenu analitiku, servis za prijavu grešaka niti kupovine u aplikaciji. Ne pristupa kontaktima, kameri ili mikrofonu, ne čita GPS koordinate i ne koristi reklamni identifikator. Muzika, zvučni efekti i ugrađeni paketi reči nalaze se u samoj aplikaciji."
+        "Šeširko nema oglase, servis za prijavu grešaka niti kupovine u aplikaciji. Ne pristupa kontaktima, kameri ili mikrofonu, ne čita GPS koordinate i ne koristi reklamni identifikator. Muzika, zvučni efekti i ugrađeni paketi reči nalaze se u samoj aplikaciji."
+      ]
+    },
+    {
+      "title": "Pozivi i deljenje rezultata",
+      "paragraphs": [
+        "Od verzije 1.8 možete otvoriti pregled poziva ili rezultata. Kada izaberete deljenje, sistemu prosleđujete poruku ili sliku sa vezom do Google Play prodavnice i, za rezultat, brojevima poena po bojama. Imena, reči i pristup sobi nisu deo poruke, slike ili QR koda. Slika se privremeno čuva u kešu aplikacije koji možete obrisati u podešavanjima Androida. Kopiranje stavlja vezu u sistemski međuspremnik.",
+        "Vi birate sa kim i putem koje aplikacije delite sadržaj. Na aplikaciju koju izaberete primenjuju se njena pravila privatnosti. Otvaranjem veze ili skeniranjem koda uređaj primaoca može posetiti Google Play. Veza ima oznake izvora i kampanje koje su iste za sve koji koriste to dugme. Ne sadrži jedinstveni kod igrača, partije ili telefona."
+      ]
+    },
+    {
+      "title": "Dobrovoljna statistika igre",
+      "paragraphs": [
+        "Verzije do 1.7 i izdanja bez modula za statistiku ne sadrže Google Analytics za Firebase. U izdanjima sa tim modulom od verzije 1.8 možete na početnom ekranu dati, odbiti ili povući pristanak na ovom telefonu. Igra radi u sva tri slučaja. Izbor se čuva na uređaju dok ga ne promenite ili obrišete podatke aplikacije.",
+        "Samo uz pristanak koristimo Google Analytics za Firebase da saznamo koliko se partija igra, koji načini igre se koriste i gde se igra prekida. Google obrađuje događaje početka i završetka partije, runde, broj prijavljenih igrača, reči, pakova i poteza, izbor načina igre, preskakanja i revanša, kao i otvaranje pregleda i korišćenje opcija deljenja. Analitici ne šaljemo imena, sadržaj reči, rezultat, primaoca, poruke, adrese lokalne mreže ili kodove sobe.",
+        "Google može obrađivati i identifikatore instalacije, podatke o uređaju, sistemu i verziji aplikacije, korišćenju, izvoru instalacije, trajanju sesija i približnoj lokaciji izvedenoj iz IP adrese. Kada nema interneta, podaci prikupljeni uz pristanak mogu se privremeno sačuvati na uređaju i poslati po uspostavljanju veze. Ne koristimo ih za oglašavanje. Google može obrađivati podatke i izvan vaše zemlje. Više na https://firebase.google.com/support/privacy.",
+        "U podešavanjima Google Analytics odabrali smo dva meseca čuvanja za podatke o pojedinačnim događajima i korisnicima, bez produženja roka zbog nove aktivnosti. Google podatke kojima je istekao rok uklanja u mesečnim ciklusima. Zbirni izveštaji mogu ostati dostupni duže. Više na https://support.google.com/analytics/answer/7667196.",
+        "Na početnom ekranu izaberite „Statistika igre je uključena“, zatim „Povuci pristanak“. Time zaustavljate dalje prikupljanje na tom uređaju i pokrećete resetovanje lokalnih analitičkih podataka. Prethodno obrađeni podaci u izveštajima se time ne brišu. Pitanja i zahteve za pristup, ispravku ili brisanje podataka možete poslati izdavaču TwoCat Games na nik395.2002@gmail.com. Ne šaljite pojmove, šifre ili PIN sobe. Pošto aplikacija nema naloge, adresa elektronske pošte ne omogućava povezivanje sa određenom instalacijom."
       ]
     },
     {
@@ -29,7 +46,7 @@
     {
       "title": "Dozvole za lokalno povezivanje",
       "paragraphs": [
-        "Android mrežne i Wi-Fi dozvole omogućavaju lokalnu vezu, pronalaženje sobe i upravljanje hotspotom koji aplikacija pokrene. Dozvola INTERNET potrebna je Androidu i za lokalne mrežne sokete; aplikacija je koristi za vezu između telefona, bez slanja podataka igre na internet.",
+        "Android mrežne i Wi-Fi dozvole omogućavaju lokalnu vezu, pronalaženje sobe i upravljanje hotspotom koji aplikacija pokrene. Dozvola INTERNET potrebna je Androidu i za lokalne mrežne sokete. U izdanjima sa statistikom služi i za slanje statistike uz pristanak.",
         "Za pravljenje lokalnog hotspota Android 13 i noviji traže dozvolu za obližnje Wi-Fi uređaje. Android 8–12 za istu sistemsku funkciju može zahtevati dozvolu i uključenu uslugu lokacije. Aplikacija ne očitava fizičku lokaciju ili GPS koordinate niti ih izvodi iz Wi-Fi podataka. Ako ne omogućite ove dozvole, možete nastaviti igru na jednom telefonu ili koristiti podržano povezivanje na već podešenoj mreži.",
         "Hotspot koji aplikacija napravi služi samo lokalnom povezivanju; ne deli mobilni internet. Ostali učesnici pridružuju mu se kroz Wi-Fi podešavanja svojih telefona. Operativni sistem upravlja sačuvanim Wi-Fi mrežama prema svojim podešavanjima."
       ]
